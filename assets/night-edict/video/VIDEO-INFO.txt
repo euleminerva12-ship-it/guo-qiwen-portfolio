@@ -1,0 +1,6 @@
+Night Edict web video
+Resolution: 1920 x 1080
+Frame rate: 30 FPS
+Codec: H.264 + AAC
+Duration: 01:51.73
+Optimized for local website playback with faststart.
